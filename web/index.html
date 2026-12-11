@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Desk</title>
+  <link rel="stylesheet" href="./desk.css">
+  <script type="module" src="./desk.js"></script>
+</head>
+<body>
+  <header><div><strong>Support Desk</strong><span id="mode">Connecting…</span></div></header>
+  <main>
+    <section class="intro">
+      <div><h1>Ticket queue</h1><p>Log support requests, set priorities, and track resolutions.</p></div>
+      <button id="new-ticket" type="button">+ New ticket</button>
+    </section>
+    <section class="metrics" aria-label="Ticket totals">
+      <div><span>Open</span><strong id="count-open">0</strong></div>
+      <div><span>In progress</span><strong id="count-progress">0</strong></div>
+      <div><span>Resolved</span><strong id="count-resolved">0</strong></div>
+    </section>
+    <section class="queue" aria-labelledby="queue-title">
+      <h2 id="queue-title">Tickets</h2>
+      <div class="filters">
+        <label>Search <input id="search" type="search" placeholder="Search titles or descriptions"></label>
+        <label>Status <select id="status-filter"><option value="">All statuses</option></select></label>
+        <label>Priority <select id="priority-filter"><option value="">All priorities</option></select></label>
+      </div>
+      <p id="feedback" role="status"></p>
+      <ul id="tickets"></ul>
+    </section>
+  </main>
+  <dialog id="ticket-dialog" aria-labelledby="dialog-title">
+    <form id="ticket-form">
+      <h2 id="dialog-title">New ticket</h2>
+      <label>Title <input name="title" id="title" required maxlength="120"></label>
+      <label>Description <textarea name="description" required maxlength="2000" rows="4"></textarea></label>
+      <label>Priority <select name="priority" id="priority"></select></label>
+      <p id="form-feedback" role="status"></p>
+      <div class="actions"><button type="button" id="cancel">Cancel</button><button type="submit">Create ticket</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
