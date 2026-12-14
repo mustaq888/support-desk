@@ -1,5 +1,11 @@
 # Support Desk
 
+Java portfolio project demonstrating REST API design, validation, persistence and optimistic locking.
+
+[Developer portfolio](https://github.com/mustaq888) · [Source repository](https://github.com/mustaq888/support-desk)
+
+## Project documentation
+
 A support ticket queue for a Java Full Stack portfolio. Create tickets with a priority, search or filter the queue, and update ticket status. The Spring Boot API validates requests and uses optimistic locking to reject stale status updates.
 
 ## Run locally
