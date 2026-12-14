@@ -33,3 +33,7 @@ Priorities are LOW, NORMAL, and HIGH. Statuses are OPEN, IN_PROGRESS, and RESOLV
 [Open the live Support Desk demo](https://support-desk-zeta-five.vercel.app/).
 
 Import the repository in Vercel using its root directory and the included `vercel.json`. Vercel serves the static web interface, where demo tickets are stored in the visitor's browser. Run the Java application locally to see the same interface use the Spring Boot API and relational database.
+
+## Verification scope
+
+Vercel production build status was READY on December 14, 2026. A ready frontend build does not by itself establish every feature or external service is operational.
